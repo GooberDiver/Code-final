@@ -4,7 +4,10 @@
  */
 package codefinal;
 
+// Importing
 import processing.core.PApplet;
+import processing.core.PImage;
+
 /**
  *
  * @author 343084331
@@ -13,6 +16,28 @@ public class Character {
     // Attributes
     private int x;
     private int y;
+    private int speed;
     private String name;
     private PApplet app;
+    private PImage image;
+    
+    // Constructor
+    public Character (PApplet p, int x, int y, int speed, String name, String imagePath) {
+        app = p;
+        this.x = x;
+        this.y = y;
+        this.speed = speed;
+        this.name = name;
+        image = app.loadImage(imagePath);
+    }
+    
+    // Behaviour
+    public void move (int dx, int dy) {
+        x += dx;
+        y += dy;
+    }
+    
+    public void draw () {
+        app.image(image, x, y);
+    }
 }
