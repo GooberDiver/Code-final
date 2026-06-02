@@ -10,14 +10,14 @@ package codefinal;
  */
 public class HeldItem {
     // Attirbutes
-    private int x;
-    private int y;
+    private int itemX;
+    private int itemY;
     private boolean itemUsed;
     
     // Constructor
     public HeldItem (int x, int y) {
-        this.x = x;
-        this.y = y;
+        itemX = x;
+        itemY = y;
         itemUsed = false;
     }
 }
